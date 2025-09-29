@@ -1,0 +1,3 @@
+# A simple webview2 browser
+Based on the official demo of WebView2Browser, improvements have been made and bugs have been fixed. This is a Chinese project. Changes include: modifying the home page, generating QR codes, directly opening new tabs, optimizing the menu, and adding the function to receive startup parameters, etc.<br>
+在WebView2Browser的官方demo基础上加以改进，修复BUG。这是一个中文项目。改变之处：改变主页、二维码生成、直接打开新标签页、菜单优化、增加启动参数接收功能等。
