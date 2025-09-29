@@ -1,0 +1,652 @@
+/*公共布局*/
+
+a,
+a:hover,
+a:visited {
+    text-decoration: none;
+}
+
+span {
+    background-color: transparent;
+}
+
+li {
+    list-style: none;
+}
+
+ul {
+    padding: 0 10px;
+    display: inline-block;
+    width: 100%;
+    margin: 0 auto;
+    margin: 0!important;
+}
+
+
+/*媒体查询*/
+
+@media (max-width: 768px) {
+    /*小屏*/
+    #main {
+        background: url(../img/bg-xs.jpg) no-repeat;
+        background-attachment: fixed;
+        background-size: cover;
+    }
+    .search-box {
+        margin: 0;
+    }
+    .inputDiv {
+        margin: 30px 20px 0;
+    }
+}
+
+@media (min-width: 768px) {
+    /*大屏*/
+    #main {
+        background: url(../img/bg.jpg) no-repeat;
+        background-attachment: fixed;
+        background-size: cover;
+    }
+    .search-box {
+        margin: 20px 70px 0 70px;
+    }
+    .inputDiv {
+        margin: 30px 130px 0;
+    }
+}
+
+#main {
+    background-color: #fff;
+    margin: 0;
+}
+
+#menu::-webkit-scrollbar {
+    /*滚动条整体样式*/
+    width: 10px;
+    /*高宽分别对应横竖滚动条的尺寸*/
+    height: 10px;
+    scrollbar-arrow-color: red;
+}
+
+#menu::-webkit-scrollbar-thumb {
+    /*滚动条里面小方块*/
+    border-radius: 5px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+    background: rgba(0, 0, 0, 0.2);
+    scrollbar-arrow-color: red;
+}
+
+#menu::-webkit-scrollbar-track {
+    /*滚动条里面轨道*/
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+    border-radius: 0;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+
+/*搜索盒子*/
+
+#logo {
+    margin: 0 auto;
+}
+
+#logo div {
+    margin: 0 auto;
+    width: 300px;
+}
+
+#img {
+    animation: fade-in;
+    animation-duration: 0.2s;
+    -webkit-animation: fade-in 0.2s;
+    width: 300px;
+}
+
+
+/*搜索提示词*/
+
+#searchlist {
+    width: 100%;
+    position: absolute;
+    background-color: rgba(249, 240, 218, 0.9);
+    border-radius: 5px;
+    margin-top: 10px;
+    display: none;
+}
+
+#searchlist ul {
+    padding: 10px;
+}
+
+#searchlist ul a li {
+    color: #777;
+    text-align: left;
+    padding: 8px 0;
+    border-radius: 5px;
+}
+
+#searchlist ul a li:hover,
+.activeli {
+    color: lightcoral;
+    background-color: #DCDCDC;
+}
+
+#searchlist ul a li span {
+    -webkit-tap-highlight-color: #00000000;
+    list-style: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    line-height: 16px;
+    text-align: center;
+    background: lightblue;
+    margin-right: 10px;
+    border-radius: 10px;
+    color: #999;
+}
+
+
+/*标签、导航选择器*/
+
+.Select {
+    margin: 20px auto 0;
+    color: #00868B;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    width: 50%;
+    font-size: 16px;
+}
+
+.Select hr {
+    visibility: hidden;
+}
+
+
+/*搜索框*/
+
+.inputDiv {
+    padding: 0;
+    z-index: 0;
+    animation: fade-in;
+    animation-duration: 0.5s;
+    -webkit-animation: fade-in 0.5s;
+    position: relative;
+    border-radius: 0px;
+}
+
+.inputDiv input,
+.inputDiv button {
+    border: none;
+    outline: none;
+    border-radius: 3px;
+}
+
+.inputDiv input {
+    width: 100%;
+    height: 42px;
+    background: #F9F0DA;
+    color: #575757;
+    padding-left: 15px;
+    transition: box-shadow 0.2s;
+    -moz-transition: box-shadow 0.2s;
+    /* Firefox */
+    -webkit-transition: box-shadow 0.2s;
+    /* Safari and Chrome */
+    -o-transition: box-shadow 0.2s;
+    /* Opera */
+}
+
+.inputDiv input:focus {
+    box-shadow: 0px 0px 0px 4px #F9F0DA;
+}
+
+.inputDiv button {
+    height: 26px;
+    width: 26px;
+    padding: 2px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #00868B;
+    cursor: pointer;
+}
+
+.inputDiv button:before {
+    content: "\f105";
+    font-family: FontAwesome;
+    color: #F9F0DA;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/*侧边栏按钮*/
+
+.slidebtn {
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.slidebtn:hover {
+    background-color: rgba(211, 211, 211, 0.2);
+}
+
+.btn-daytips, .new-info {
+    position: fixed;
+    left: calc(100vw - 96px);
+    top: 0;
+    width: 96px;
+    height: 96px;
+    transition: left 0.3s;
+}
+
+html.slideout-open .btn-daytips {
+    left: calc(100vw - 96px - 290px);
+}
+
+.btn-daytips.js-slideout-info {
+    cursor: pointer;
+    left: calc(100vw - 96px * 2);
+}
+
+html.slideout-open .btn-daytips.js-slideout-info {
+    left: calc(100vw - 96px * 2 - 290px);
+}
+
+.new-info {
+    display: none;
+    width: 16px;
+    height: 16px;
+    background: red;
+    position: fixed;
+    left: calc(100vw - 96px - 16px);
+    top: 0;
+    border-radius: 50%;
+}
+
+html.slideout-open .new-info {
+    left: calc(100vw - 96px - 16px - 290px);
+}
+
+.btn-daytips.js-slideout-info.new {
+    animation: tada 1s infinite;
+}
+
+.btn-daytips.js-slideout-info.new + .new-info {
+    display: block;
+}
+
+
+
+/*标签*/
+
+.folder {
+    animation: fade-in;
+    animation-duration: 1s;
+    -webkit-animation: fade-in 1s;
+    width: 100%;
+    margin-top: 10px;
+    display: block;
+}
+
+.folder-item {
+    margin-bottom: 10px;
+}
+
+.folder-item-box,
+.folder-item-img {
+    width: 50px;
+    margin: 0 auto;
+    border-radius: 38%;
+    transition: all .2s ease;
+}
+
+.folder-item2 {
+    margin-bottom: 20px;
+}
+
+.folder-item-box2,
+.folder-item-img2 {
+    width: 42px;
+    margin: 0 auto;
+    border-radius: 38%;
+    transition: all .2s ease;
+}
+
+.folder-item-img:hover,
+.folder-item-img2:hover {
+    transform: translate3d(0, -3px, 0);
+    box-shadow: rgba(33, 33, 33, 0.75) 0 14px 12px -7px!important;
+}
+
+.folder-item-box p {
+    font-size: 12px;
+    color: #969696;
+    width: 100%;
+    margin: 10px 0 0 0;
+    text-align: center;
+}
+
+#like_media {
+    display: none;
+}
+
+#like_media p {
+    font-size: 12px;
+    color: black;
+    width: 200%;
+    margin: 10px 0 0 -50%;
+    text-align: center;
+    line-height: 12px;
+}
+
+#like_media .folder-item-img2, #like_media .folder-item-box2,
+#like_media .folder-item-img, #like_media .folder-item-box {
+    border-radius: 16%;
+}
+
+
+/*导航*/
+
+.nav {
+    animation: fade-in;
+    animation-duration: 1s;
+    -webkit-animation: fade-in 1s;
+    width: 100%;
+    margin-top: 10px;
+    display: none;
+}
+
+
+/*侧边栏内容*/
+
+blockquote {
+    margin: 0!important;
+    font-weight: bold;
+    color: black;
+}
+
+.menu ul a li {
+    float: left;
+}
+
+.sidenav-btn {
+    font-size: 14px;
+    margin: 2% 4%;
+    padding: 6px;
+    border-radius: 5px;
+    background-color: #E3E3E3;
+    color: black;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    width: 42%;
+    transition: 0.3s;
+    /*标签延迟0.3s显示*/
+}
+
+.sidenav-btn.scimp {
+    animation: sc_important 2s infinite;
+    -webkit-animation: sc_important 2s infinite;
+}
+
+.sidenav-btn:hover {
+    background-color: lightgray;
+}
+
+.sidenav-btn p {
+    margin: 0;
+    font-size: 10px;
+    text-align: center;
+    color: gray;
+}
+
+#tp-weather-widget .sw-container {
+    z-index: 9;
+    left: unset;
+    right: 10px;
+    top: unset;
+    bottom: 10px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px;
+}
+
+
+/*动画*/
+
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+    }
+    /*初始状态 透明度为0*/
+    40% {
+        opacity: 0;
+    }
+    /*过渡状态 透明度为0*/
+    100% {
+        opacity: 1;
+    }
+    /*结束状态 透明度为1*/
+}
+
+@-webkit-keyframes fade-in {
+    /*针对webkit内核*/
+    0% {
+        opacity: 0;
+    }
+    40% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes sc_important {
+    0% {
+        background-color: #E3E3E3;
+    }
+    50% {
+        background-color: #ffbbbb;
+    }
+    100% {
+        background-color: #E3E3E3;
+    }
+}
+
+@-webkit-keyframes sc_important {
+    0% {
+        background-color: #E3E3E3;
+    }
+    50% {
+        background-color: #ffbbbb;
+    }
+    100% {
+        background-color: #E3E3E3;
+    }
+}
+
+body {
+  -webkit-user-select: none; /* safari/chrome */
+  -moz-user-select: none; /* firefox */
+  -ms-user-select: none; /* ie */
+  user-select: none;
+}
+
+.ChatBox {
+    width: 45vmin;
+    height: 80vmin;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    animation: fade-in;
+    animation-duration: 0.2s;
+}
+
+
+.ChatBox {
+    display: none;
+    position: absolute;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ChatBoxChild {
+    width: 100%;
+    height: calc(100% - 32px);
+    background-color: #575757;
+    overflow-y: auto;
+    display: block;
+    container-type: inline-size;
+}
+
+.ChatComb {
+    display: block;
+    margin: 5%;
+    margin-bottom: 10cqw;
+    text-align: left;
+    position: relative;
+}
+
+.HadeImage {
+    display: inline-block;
+    width: 10%;
+    height: 0;
+    padding-bottom: 10%;
+    border-radius: 50%;
+    background: #00868B;
+    
+    font-size: 5cqw;
+    line-height: 10cqw;
+    text-align: center;
+    overflow: hidden;
+    color: white;
+    vertical-align: top;
+    margin-top: 6px;
+}
+
+.ChatBody {
+    display: inline-block;
+    position: relative;
+    padding: 2.5%;
+    margin-left: 10%;
+    max-width: 70%;
+    color: #000000;
+    background: #00ff88;
+    border-radius: 10px;
+    word-wrap: break-word;
+    text-align: left;
+    line-height: 32px;
+    cursor: pointer;
+}
+
+.ChatComb.new .ChatBody::before {
+    content: "n";
+    line-height: 16px;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    width: 16px;
+    height: 16px;
+    display: block;
+    background-color: red;
+    position: absolute;
+    right: -32px;
+    top: 0;
+    border-radius: 50%;
+}
+
+.ChatBody:after {
+    content: "";
+    width: 0;
+    height: 0;
+    display: block;
+    border-style: solid;
+    border-width: 12px;
+    border-color: transparent #00ff88 transparent transparent;
+    position: absolute;
+    top: 12px;
+    left: -20px;
+}
+
+.ChatBar {
+    display: block;
+    width: 100%;
+    height: 32px;
+    background-color: #f1f1f1;
+    line-height: 32px;
+}
+
+#ChatCloseButton {
+    float: right;
+    margin-left: -32px;
+    width: 32px;
+    height: 32px;
+}
+#ChatCloseButton::after {
+    display: block;
+    content: "x";
+    text-align: center;
+    line-height: 16px;
+    margin: 8px;
+    width: 16px;
+    height: 16px;
+    background: red;
+    border-radius: 50%;
+}
+
+.ChatBoxChild::-webkit-scrollbar {
+  width: 12px;        /* 垂直滚动条宽度 */
+  height: 12px;       /* 水平滚动条高度 */
+}
+
+.ChatBoxChild::-webkit-scrollbar-track {
+  background: #f1f1f1;  /* 滚动条轨道背景 */
+}
+
+.ChatBoxChild::-webkit-scrollbar-thumb {
+  background: #c1c1c1;  /* 滑块颜色 */
+  border: 2px solid #fff;/* 白色边框营造悬浮感 */
+  border-radius: 8px;   /* 滑块圆角 */
+}
+
+.ChatBoxChild::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;  /* 悬停状态颜色 */
+}
+
+.ChatBody .VoiceIcon {
+    width: 32px;
+    height: 32px;
+    background-image: url(../img/wx_voice.png);
+    background-repeat: no-repeat;
+    background-position: 0 -64px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.ChatBody .VoiceIcon.playing {
+    animation: voice_ing 1s steps(3) infinite;
+}
+
+@keyframes voice_ing {
+    0%{
+        background-position: 0 0;
+    }
+    100%{
+        background-position: 0 -96px;
+    }
+}
+
+@keyframes tada {
+   0% {transform: scale(1);} 
+   10%, 20% {transform: scale(0.9) rotate(-3deg);} 
+   30%, 50%, 70%, 90% {transform: scale(1.1) rotate(3deg);} 
+   40%, 60%, 80% {transform: scale(1.1) rotate(-3deg);} 
+   100% {transform: scale(1) rotate(0);} 
+}

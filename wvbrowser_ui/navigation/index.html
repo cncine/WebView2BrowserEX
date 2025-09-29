@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title id="title"></title>
+    <meta name="keywords" content="网页导航">
+    <meta name="description" content="单纯就是一个导航">
+    <link rel="stylesheet icon" href="img/icon.ico" />
+    <link rel="stylesheet" type="text/css" href="bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <script type="text/javascript" src="js/jQuery.js"></script>
+    <script type="text/javascript" src="bootstrap/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="css/slideout.css">
+    <link rel="icon" href="./home.ico" type="image/x-icon">
+    <script>
+        var now = new Date().getTime();
+        document.write('<link href="css/style.css?v=' + now + '" rel="stylesheet" type="text/css"/>');
+    </script>
+</head>
+
+<body>
+    <nav id="menu" class="menu">
+        <blockquote class="blockquote">▎ 置顶</blockquote>
+        <ul>
+            <a target="_blank" href="https://hk.xue88.icu/fastnews/d.html">
+                <li class="sidenav-btn scimp">森禅博客主页
+                    <p>何不一看？</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://bbs.xue88.icu/">
+                <li class="sidenav-btn">森禅论坛
+                    <p>一日不聊心里慌</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://tv.baozangdh.com/">
+                <li class="sidenav-btn">宝藏影视导航
+                    <p>森禅的收藏</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://hifini.net/">
+                <li class="sidenav-btn">hifi听歌网
+                    <p>森禅的收藏</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.bilibili.com/video/BV1wu4m137W7/?spm_id_from=333.337.search-card.all.click&vd_source=b989ff4e0e051c885d277f2ad73f8550&t=9">
+                <li class="sidenav-btn">点一下赤石
+                    <p>我们喜欢你！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://trow.cc/wiki/scp/start">
+                <li class="sidenav-btn">SCP基金会
+                    <p>一个备份的网站</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 父亲常看</blockquote>
+        <ul>
+            <a target="_blank" href="https://www.ixigua.com/">
+                <li class="sidenav-btn">西瓜视频
+                    <p>视频网站(已故)</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.douyin.com/root/search/%E5%8D%A2%E6%97%BA%E8%BE%BE%E9%9D%92%E5%B9%B4%E5%9B%A2?aid=e3bc4f69-8027-4da6-814b-bf3f4cd091fc&type=general">
+                <li class="sidenav-btn">抖音卢旺达
+                    <p>卢旺达青年团</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://weibo.com/">
+                <li class="sidenav-btn">微博
+                    <p>必须得看，不看不行</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.hao123.com/">
+                <li class="sidenav-btn">好123
+                    <p>这是我的起点</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://tieba.baidu.com/f?kw=%E6%9D%8E%E7%8E%89%E5%88%9A&tab=main">
+                <li class="sidenav-btn">李玉刚吧
+                    <p>我是他忠实粉丝</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.douban.com/">
+                <li class="sidenav-btn">豆瓣
+                    <p>看剧评剧好帮手</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.eastmoney.com/">
+                <li class="sidenav-btn">东方财富网
+                    <p>钱！我要挣钱！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.eworldship.com/index.html">
+                <li class="sidenav-btn">国际船舶网
+                    <p>中国船NO.1</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://gaoloumi.cc/forum.php">
+                <li class="sidenav-btn">高楼迷论坛
+                    <p>中国不许超500米</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://h5mota.com/play/#/?searchStr=%E5%B7%A7%E5%B7%A7&page=1">
+                <li class="sidenav-btn">彩色魔塔
+                    <p>谁不想打打魔塔</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.youku.com/ku/webhome">
+                <li class="sidenav-btn">优酷
+                    <p>视频御三家</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://v.qq.com/">
+                <li class="sidenav-btn">腾讯视频
+                    <p>视频御三家</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.iqiyi.com/">
+                <li class="sidenav-btn">爱奇艺
+                    <p>视频御三家</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://ptttaiwan.com/#google_vignette">
+                <li class="sidenav-btn">台湾PTT
+                    <p>看一帮台巴子</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.nmzkzk.com/type/1">
+                <li class="sidenav-btn">金牌影院
+                    <p>父亲专属平台</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.santaihu.com/">
+                <li class="sidenav-btn">三泰虎
+                    <p>了解印度人</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.ifeng.com/">
+                <li class="sidenav-btn">凤凰网
+                    <p>我要看看新闻</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 常用工具</blockquote>
+        <ul>
+            <a target="_blank" href="https://www.weather.com.cn/">
+                <li class="sidenav-btn">中国天气网
+                    <p>看天气预报就五分钟</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://easy-timer.net/zh">
+                <li class="sidenav-btn">在线倒计时器
+                    <p>我有事不能忘</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.bmcx.com/">
+                <li class="sidenav-btn">便民查询网
+                    <p>工具大全</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://map.baidu.com/">
+                <li class="sidenav-btn">百度地图
+                    <p>一看路就熟！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.ctrip.com/">
+                <li class="sidenav-btn">携程旅行
+                    <p>给他买票去！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.zhipin.com/">
+                <li class="sidenav-btn">BOSS直聘
+                    <p>给他找工作真难啊</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.taobao.com/">
+                <li class="sidenav-btn">淘宝
+                    <p>淘件好宝贝</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.jd.com/">
+                <li class="sidenav-btn">京东
+                    <p>有钱就买！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.bilibili.com/">
+                <li class="sidenav-btn">B站
+                    <p>ACG爱好者天堂</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.deepseek.com/">
+                <li class="sidenav-btn">deepseek
+                    <p>深度求索</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 工具</blockquote>
+        <ul>
+            <a target="_blank" href="http://forsigner.com/browser-md5-file/">
+                <li class="sidenav-btn">查询文件MD5
+                    <p>forsigner的项目</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://www.speedtest.cn/">
+                <li class="sidenav-btn">SpeedTest
+                    <p>测速网</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://ip.tool.chinaz.com/">
+                <li class="sidenav-btn">IP查询
+                    <p>站长工具</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://pandao.github.io/editor.md/">
+                <li class="sidenav-btn">MD编辑器
+                    <p>在线编辑MD</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://mm.edrawsoft.cn/">
+                <li class="sidenav-btn">思维导图
+                    <p>在线思维导图工具</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.desmos.com/calculator">
+                <li class="sidenav-btn">desmos
+                    <p>在线函数图生成</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://123apps.com/cn/">
+                <li class="sidenav-btn">123apps
+                    <p>免费网络应用</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://tool.oschina.net/">
+                <li class="sidenav-btn">OSCHINA
+                    <p>应有尽有</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://5iux.cn/base64/">
+                <li class="sidenav-btn">base64
+                    <p>加密解密base64</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://ping.pe/">
+                <li class="sidenav-btn">ping.pe
+                    <p>黑科技感的ping</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://m.apkpure.com/cn/">
+                <li class="sidenav-btn">Apkpure
+                    <p>国外类谷歌应用店</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 学习</blockquote>
+        <ul>
+            <a target="_blank" href="https://www.youzack.com/">
+                <li class="sidenav-btn">Youzack
+                    <p>英语听背</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://www.gavo.t.u-tokyo.ac.jp/ojad/chi/pages/home">
+                <li class="sidenav-btn">OJAD
+                    <p>在线日语声调词典</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.weblio.jp/">
+                <li class="sidenav-btn">Weblio
+                    <p>好用的日语词典</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://hinoki-project.org/natsume/">
+                <li class="sidenav-btn">日语作文支援
+                    <p>日语作文搭配</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://nihongonosensei.net/">
+                <li class="sidenav-btn">日本語教師
+                    <p>一个日语老师的博客</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 文件传送</blockquote>
+        <ul>
+            <a target="_blank" href="https://cowtransfer.com/">
+                <li class="sidenav-btn">奶牛快传
+                    <p>安全、省时高效</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.wenshushu.cn/">
+                <li class="sidenav-btn">文叔叔
+                    <p>传文件的酸爽！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://app.tmp.link/">
+                <li class="sidenav-btn">TMPLink
+                    <p>简单临时文件中转</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://pan.baidu.com/">
+                <li class="sidenav-btn">百度云盘
+                    <p>毒！</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://cloud.189.cn/">
+                <li class="sidenav-btn">天翼云盘
+                    <p>酷友说挺好</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 社交媒体</blockquote>
+        <ul>
+            <a target="_blank" href="https://www.52pojie.cn/">
+                <li class="sidenav-btn">吾爱破解
+                    <p>软件破解基地</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.youtube.com/">
+                <li class="sidenav-btn">Youtube
+                    <p>国外视频网站</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.csdn.net/">
+                <li class="sidenav-btn">CSDN
+                    <p>IT技术社区</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.zhihu.com/">
+                <li class="sidenav-btn">知乎
+                    <p>有问题，上知乎</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.weibo.com/">
+                <li class="sidenav-btn">微博
+                    <p>欣赏世界精彩瞬间</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.instagram.com/">
+                <li class="sidenav-btn">Instagram
+                    <p>国外图片分享社区</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://twitter.com/">
+                <li class="sidenav-btn">Twitter
+                    <p>国外微博</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.facebook.com/">
+                <li class="sidenav-btn">Facebook
+                    <p>一本面子书</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 个人网站</blockquote>
+        <ul>
+            <a target="_blank" href="https://kksan.top">
+                <li class="sidenav-btn">小K同學的博客
+                    <p>随便写点东西</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.htcp.net/">
+                <li class="sidenav-btn">云梦小站
+                    <p>安卓新资源</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.423down.com/">
+                <li class="sidenav-btn">423down
+                    <p>软件搬运工</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 新闻</blockquote>
+        <ul>
+            <a target="_blank" href="http://www.chinadaily.com.cn/">
+                <li class="sidenav-btn">中国日报</li>
+            </a>
+            <a target="_blank" href="http://www.sc168.com/">
+                <li class="sidenav-btn">顺德新闻</li>
+            </a>
+            <a target="_blank" href="http://news.cctv.com/">
+                <li class="sidenav-btn">央视新闻</li>
+            </a>
+            <a target="_blank" href="https://www.thepaper.cn/">
+                <li class="sidenav-btn">澎湃新闻</li>
+            </a>
+            <a target="_blank" href="https://www.hk01.com/">
+                <li class="sidenav-btn">香港01</li>
+            </a>
+            <a target="_blank" href="https://www.msn.com/zh-tw/news">
+                <li class="sidenav-btn">台湾即时新闻</li>
+            </a>
+            <a target="_blank" href="https://www.bbc.com/">
+                <li class="sidenav-btn">BBC</li>
+            </a>
+            <a target="_blank" href="https://www.nhk.or.jp/">
+                <li class="sidenav-btn">NHK</li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 追剧</blockquote>
+        <ul>
+            <a target="_blank" href="https://www.mp4ba.vip/">
+                <li class="sidenav-btn">MP4吧
+                    <p>高清MP4吧</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.yyets.com/">
+                <li class="sidenav-btn">YYeTs
+                    <p>人人字幕组</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://ddrk.me/">
+                <li class="sidenav-btn">低端影视
+                    <p>超清在线视频站</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://www.novipnoad.com/">
+                <li class="sidenav-btn">NO视频
+                    <p>不负追剧好时光</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://www.doki8.com/">
+                <li class="sidenav-btn">doki8
+                    <p>心动日剧</p>
+                </li>
+            </a>
+            <a target="_blank" href="http://www.zzrbl.com/">
+                <li class="sidenav-btn">猪猪日部落
+                    <p>猪猪日剧字幕组</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.btbdys.com/">
+                <li class="sidenav-btn">哔嘀影视
+                    <p>热门最新电影</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.shenma4480.com/">
+                <li class="sidenav-btn">神马影院
+                    <p>神马都有？</p>
+                </li>
+            </a>
+        </ul>
+        <blockquote class="blockquote">▎ 开发</blockquote>
+        <ul>
+            <a target="_blank" href="https://developer.mozilla.org/zh-CN/">
+                <li class="sidenav-btn">MDN
+                    <p>服务开发者</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://cdnjs.com/">
+                <li class="sidenav-btn">cdnjs
+                    <p>Web开发资源</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.w3school.com.cn/">
+                <li class="sidenav-btn">W3school
+                    <p>Web技术教程</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://github.com/">
+                <li class="sidenav-btn">Github
+                    <p>分布式版本管理</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://codepen.io/">
+                <li class="sidenav-btn">Codepen
+                    <p>Coding online</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://uigradients.com/">
+                <li class="sidenav-btn">uiGradients
+                    <p>网页设计配色</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://cssfx.netlify.com/">
+                <li class="sidenav-btn">CSSFX
+                    <p>CSS效果</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.faviator.xyz/">
+                <li class="sidenav-btn">Faviator
+                    <p>自动生成图标</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://www.iconfont.cn/">
+                <li class="sidenav-btn">IconFont
+                    <p>阿里巴巴图标库</p>
+                </li>
+            </a>
+            <a target="_blank" href="https://cloudconvert.com/">
+                <li class="sidenav-btn">FileConvert
+                    <p>文件转换器</p>
+                </li>
+            </a>
+        </ul>
+        <!-- <blockquote class="blockquote">▎ 关于我的</blockquote>
+        <ul>
+            <a target="_blank" href="https://github.com/Jackie1123/aNavigation">
+                <li class="sidenav-btn">Github
+                    <p>本网页导航</p>
+                </li>
+            </a>
+            <a href="coolmarket://u/691518">
+                <li class="sidenav-btn">@_小K同學
+                    <p>来酷安找我</p>
+                </li>
+            </a>
+        </ul> -->
+        <blockquote class="blockquote">▎ 设置</blockquote>
+        <ul>
+            <a href="#">
+                <li class="sidenav-btn" id="night">夜间模式</li>
+            </a>
+            <a href="#">
+                <li class="sidenav-btn" id="bg">干掉/显示壁纸</li>
+            </a>
+        </ul>
+        <p style="width:100%;text-align:center;margin:0 auto;font-size:14px;color:lightgray;">2020-2022 © <a style="color: lightgray;" href="http://www.coolapk.com/u/691518">小K同學</a><br>ALL RIGHTS RESERVED.</p>
+    </nav>
+
+    <!-- 主页面 -->
+    <main id="main" class="panel">
+        <!-- 天气 -->
+        <div id="tp-weather-widget"></div>
+        <!-- 主容器 -->
+        <div class="container">
+
+            <!-- 侧边栏按钮 -->
+            <img class="slidebtn btn-hamburger js-slideout-toggle" src="img/menu.svg" />
+            <!-- 做点什么？ -->
+            <img class="slidebtn btn-daytips js-slideout-tips" src="img/tips.svg" />
+            <!-- 消息 -->
+            <img class="slidebtn btn-daytips js-slideout-info" src="img/info.svg" />
+            <i class="new-info"></i>
+            <!-- 搜索盒子 -->
+            <div class="search-box">
+                <!-- logo -->
+                <div id="logo">
+                    <div id="state">
+                        <a href="folder://"><img id="img" src="img/bing.png" /></a>
+                    </div>
+                </div>
+
+                <!-- 搜索框 -->
+                <div class="inputDiv">
+                    <form id="form" action="https://cn.bing.com/search" target="_self" onsubmit="return check()">
+                        <input onmouseover="this.focus()" onfocus="this.select()" id="inputText" type="text" placeholder="Bing搜索..." name="q" size="30" />
+                        <button id="submitButton" class="submitButton" type="submit"></button>
+                    </form>
+                    <!-- 搜索提示词 -->
+                    <div id="searchlist">
+                        <ul id="list"></ul>
+                    </div>
+                </div>
+
+                <!-- 书签、引擎选择器 -->
+                <div id="Select" class="Select" onclick="select()">
+                    <hr>书签
+                    <img src="img/search-change.svg?v=2ae7ab8" />
+                </div>
+                <!-- 书签 -->
+                <div id="folder" class="folder">
+                    <ul></ul>
+                </div>
+
+                <!-- 收藏媒体 -->
+                <div id="like_media" class="folder">
+                    <ul></ul>
+                </div>
+
+                <!-- 导航引擎 -->
+                <div id="nav" class="nav">
+                    <ul></ul>
+                </div>
+
+                <!-- 更新提示框 -->
+                <!-- <div id="alert" class="alert alert-info alert-dismissible" role="alert">
+                    <button type="button" id="closealert" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <strong>有新版本啦！</strong>赶紧清除缓存刷新看下吧！更新内容可查看<a target="_blank" href="https://kksan.top/f5404b68deeb4634b39dac0bc67ec693" class="alert-link">更新日志</a>。
+                </div> -->
+
+            </div>
+            <div class="ChatBox">
+                <div class="ChatBar">
+                    聊天窗口<div id="ChatCloseButton"></div>
+                </div>
+                <div class="ChatBoxChild">
+                    
+                </div>
+            </div>
+    </main>
+
+    <script type="text/javascript" src="js/slideout.min.js"></script>
+    <script type="text/javascript">
+        var slideout = new Slideout({
+            'panel': document.getElementById('main'),
+            'menu': document.getElementById('menu'),
+            'padding': 290,
+            'tolerance': 70
+        });
+        document.querySelector('.js-slideout-toggle').addEventListener('click',
+            function() {
+                slideout.toggle();
+            });
+        document.querySelector('.menu').addEventListener('click',
+            function(eve) {
+                if (eve.target.nodeName === 'A') {
+                    slideout.close();
+                }
+            });
+        $(document).click(function(e) {
+            var Class = $(e.target).attr("class");
+            var Id = $(e.target).attr("id");
+            if (Class == 'panel slideout-panel slideout-panel-left' || Class == 'folder-item col-xs-3 col-sm-2' || Class == 'search-box' || Id == 'inputText' || Id == 'logo') {
+                // slideout.close();
+            }
+        });
+        slideout.toggle();
+        (function(){
+            const cList = [
+                "打会魔塔，锻炼脑力","看看电视剧，看你喜欢的谍战片","如果天气好，出门走一走","看看微博，有没有新鲜事",
+                "玩会植物大战僵尸","看会古装剧，或是现代电视剧","和朋友亲戚联系一下，陪森禅玩会游戏","看看金融形势，规划一下人生",
+                "听听音乐，看看明星或是直播","看看小说、书籍或是专家解说"
+            ];
+            const midnight = new Date(new Date());
+            midnight.setHours(0, 0, 0, 0);
+            tDay = Math.floor(midnight.getTime() / (1000 * 60 * 60 * 24));
+            document.getElementsByClassName('js-slideout-tips')[0].title = "今天干什么：\n" + cList[tDay % cList.length];
+
+
+            const voiceList = [
+                ["黑", "./res/黑手哥我草你妈的狗★.mp3", "#e60012"],
+                ["黑", "./res/黑手哥老逼登★.mp3", "#f39800"],
+                ["开", "./res/五五开骂人.mp3", "#fff100"],
+                ["阳", "./res/丢尿坑里★.mp3", "#22ac38"],
+                ["李", "./res/阳阳畜生.mp3", "#00a0e9"],
+                ["李", "./res/李骂我.mp3", "#00479d"],
+                ["薛", "./res/大虎逼.mp3", "#601986"]
+            ];
+            window.$voice_played = localStorage.getItem("voice_played");
+
+            var itemCount = parseInt(localStorage.getItem("voice_count") || 0);
+            if (parseInt(localStorage.getItem("save_date") || 0) != tDay) {
+                localStorage.setItem("save_date", tDay);
+                if (itemCount + 1 <= voiceList.length) {
+                    itemCount++;
+                    localStorage.setItem("voice_count", itemCount);
+                    localStorage.setItem("vocie_newInfo", true);
+                }
+            }
+
+            if (localStorage.getItem("vocie_newInfo") === "true") {
+                document.querySelector(".js-slideout-info").classList.add("new");
+            }
+
+            if (window.$voice_played == undefined) {
+                window.$voice_played = [];
+            } else {
+                window.$voice_played = JSON.parse(window.$voice_played);
+            }
+            var doc_voice = "";
+            for (var i = 0; i < Math.min(voiceList.length, itemCount); i++) {
+                doc_voice += `
+                    <div class="ChatComb${window.$voice_played.indexOf(i) != -1 ? "" : " new"}">
+                        <div class="HadeImage" style="background: ${voiceList[i][2]}">${voiceList[i][0]}</div><div class="ChatBody" onclick="play_voice(${i});"><div class="VoiceIcon"></div>&emsp;语音</div>
+                        <audio src="${voiceList[i][1]}" preload="none"></audio>
+                    </div>
+                `;
+            }
+            const _chat = document.querySelector(".ChatBox .ChatBoxChild");
+            _chat.innerHTML = doc_voice;
+            _chat.scrollTo(0, _chat.scrollHeight);
+            document.querySelector(".js-slideout-info").onclick = function () {
+                this.classList.remove("new");
+                localStorage.setItem("vocie_newInfo", false);
+                document.querySelector(".ChatBox").style.display = "block";
+            };
+            document.querySelector("#ChatCloseButton").onclick = function () {
+                document.querySelector(".ChatBox").style.display = "none";
+            }
+        })();
+        function play_voice(i) {
+            const au_objs = document.querySelectorAll(".ChatComb audio");
+            const au_obj = au_objs[i];
+            if (window.$voice_played.indexOf(i) == -1) {
+                window.$voice_played.push(i);
+                localStorage.setItem("voice_played", JSON.stringify(window.$voice_played));
+                document.querySelectorAll(".ChatComb")[i].classList.remove("new");
+            }
+            if (!au_obj.hasAttribute("ce")) {
+                au_obj.setAttribute("ce", true);
+                au_obj.addEventListener("ended", function() {
+                    document.querySelectorAll(".ChatComb .VoiceIcon")[i].classList.remove("playing");
+                });
+            }
+            if (!au_obj.paused) {
+                au_obj.pause();
+                au_obj.currentTime = 0;
+                document.querySelectorAll(".ChatComb .VoiceIcon")[i].classList.remove("playing");
+                return;
+            }
+            au_objs.forEach(function(currentValue, index, array) {
+                if (!currentValue.paused) {
+                    currentValue.pause();
+                    currentValue.currentTime = 0;
+                    document.querySelectorAll(".ChatComb .VoiceIcon")[index].classList.remove("playing");
+                }
+            });
+            au_obj.play();
+            document.querySelectorAll(".ChatComb .VoiceIcon")[i].classList.add("playing");
+        }
+    </script>
+
+</body>
+<script type="text/javascript">
+    document.write('<script src="js/main.js?v=' + now + '"><\/script\>');
+</script>
+
+</html>
